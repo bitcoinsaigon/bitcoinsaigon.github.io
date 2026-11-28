@@ -20,7 +20,7 @@ As in previous years, the market is family-friendly, and children are very welco
 
 That reflects the long-term outlook at the heart of our community. We want to invest in a brighter future for the next generation, strengthen our local community and support people and initiatives that make a positive difference.
 
-[Watch a video from last year's Christmas market](https://odysee.com/@BitcoinSaigon:a/flea-market-xmas-2025:1).
+<iframe id="odysee-iframe" style="width:100%; aspect-ratio:16 / 9;" src="https://odysee.com/%24/embed/%40BitcoinSaigon%3Aa%2Fflea-market-xmas-2025%3A1?r=DyDgLXcpYQbWcEzTJz8fZg8gSPEsNcuS" allowfullscreen></iframe>
 
 There will be live music, the popular bouncy castle and vendors from around the community. We’re bringing a little Christmas atmosphere to Saigon, with handmade goods, homemade food and gifts for the people you care about.
 
